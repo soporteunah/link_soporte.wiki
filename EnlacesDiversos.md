@@ -1,1 +1,3 @@
 EnlacesDiversos:
+TicketInformatico:
+InventarioHardwareSoftware
